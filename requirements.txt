@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-ollama
+weaviate-client
+pydantic
+unstructured
+pymupdf
+pillow
+numpy
+pdfplumber
+ragas
+datasets
